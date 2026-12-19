@@ -1,0 +1,25 @@
+# Credentials
+.env
+.streamlit/secrets.toml
+
+# Database files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Backup files
+app_backup.py
